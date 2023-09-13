@@ -1,0 +1,1 @@
+Goal: Create a vertical wise breakdown for PG Fees to obtain a daily tracking and validate the data from the payment providers. 
