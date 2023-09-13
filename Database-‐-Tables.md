@@ -1,0 +1,1 @@
+prod_dwh.wallet_transaction_details 
